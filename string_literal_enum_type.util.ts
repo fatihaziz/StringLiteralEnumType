@@ -1,4 +1,4 @@
-// License MIT
+// SPDX-License-Identifier: LicenseRef-MITNC-1.0
 // made by Fatih, with sleepy eyes 💤
 
 // better yet, you could use safely typeguard like this
